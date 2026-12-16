@@ -1,0 +1,30 @@
+{
+  "title": "Smithery MCP Servers Scraper - MCP Directory Data Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchUrls": {
+      "title": "Search URLs",
+      "type": "array",
+      "description": "Directory, search or category URLs to scrape.",
+      "editor": "stringList",
+      "default": [
+        "https://smithery.ai/"
+      ],
+      "prefill": [
+        "https://smithery.ai/"
+      ]
+    },
+    "maxResults": {
+      "title": "Max results per URL",
+      "type": "integer",
+      "description": "Maximum rows to return for each input URL.",
+      "default": 10,
+      "prefill": 10,
+      "minimum": 1,
+      "maximum": 1000,
+      "editor": "number"
+    }
+  },
+  "required": []
+}

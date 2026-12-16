@@ -1,0 +1,30 @@
+{
+  "actor": {
+    "id": "ZouKSmReve4Lb2jiL",
+    "fullName": "benthepythondev/smithery-mcp-servers-scraper",
+    "title": "Smithery MCP Servers Scraper - MCP Directory Data",
+    "url": "https://apify.com/benthepythondev/smithery-mcp-servers-scraper"
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.0025,
+      "BRONZE": 0.00225,
+      "SILVER": 0.002125,
+      "GOLD": 0.002
+    }
+  },
+  "sampleRun": {
+    "id": "ok4YZhZjGNr5UjlCL",
+    "status": "SUCCEEDED",
+    "startedAt": "2026-12-16",
+    "note": "run-sync-get-dataset-items with searchUrls [https://smithery.ai/] and maxResults 3 returned 2 rows; sample-output.json keeps both rows with starter derived fields added",
+    "rowsReturned": 2
+  },
+  "verifiedAt": "2026-12-16"
+}

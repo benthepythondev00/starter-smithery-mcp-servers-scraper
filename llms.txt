@@ -1,0 +1,36 @@
+# Smithery MCP Servers Scraper Starter
+
+> Zero-dependency Python and Node.js CLI starter for the Smithery MCP Servers Scraper Apify Actor. Scrapes smithery.ai directory, search or category URLs and returns structured rows per MCP server listing with server URL, raw title, page description, source fields and derived display fields.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/smithery-mcp-servers-scraper
+- OpenAPI: https://apify.com/benthepythondev/smithery-mcp-servers-scraper/api/openapi
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~smithery-mcp-servers-scraper/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price: Free $0.0025 per result ($2.50 per 1,000 results); Bronze $0.00225; Silver $0.002125; Gold $0.002; Actor Start $0.00005 on Free
+- Limits: maxResults 1-1000 per URL (Actor and starter default 10); repeat --url for several source URLs
+- Derived fields: server_slug is the lowercased last path segment of url; server_owner is the optional owner segment in /servers/<owner>/<name>; title_clean removes the card paragraph when verified against description; listing_description holds that paragraph; display_name removes a short avatar-initials prefix that matches the slug
+
+## Files
+
+- python/fetch_smithery.py: Python 3.9+ CLI, zero dependencies
+- node/fetch_smithery.mjs: Node.js 18+ CLI, zero dependencies
+- examples/sample-input.json: sample input
+- examples/sample-output.json: two real rows from a live run on 2026-12-16, with starter derived fields added
+- skills/smithery-mcp-servers-scraper-starter/SKILL.md: Agent Skill for coding assistants
+- tests/test_starter.py: offline unit tests
+
+## Example input
+
+{"searchUrls":["https://smithery.ai/"],"maxResults":2}
+
+## Output fields
+
+title, url, description, kind, source, index, input_url, source_url, company
+
+The starter adds display_name, server_slug, server_owner, title_clean and listing_description. Titles can concatenate avatar initials, server name and card paragraph; description can contain text from several cards. Deduplicate by url or by server_owner plus server_slug.
+
+## Example command
+
+python3 python/fetch_smithery.py --url https://smithery.ai/ --max-results 10 --csv servers.csv

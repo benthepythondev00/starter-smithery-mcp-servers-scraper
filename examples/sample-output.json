@@ -1,0 +1,32 @@
+[
+  {
+    "source": "smithery-mcp-servers-scraper",
+    "kind": "MCP servers",
+    "index": 1,
+    "title": "Exa SearchFast, intelligent web search and web crawling. Get fresh information about libraries, APIs, and SDKs.",
+    "url": "https://www.smithery.ai/servers/exa",
+    "description": "ONOneSignalOneSignal is a customer engagement platform that lets you send targeted push notifications, emails, SMS, and in-app messages, manage audiences, and track campaign performance. With the OneSignal MCP, manage your messaging directly from your AI assistant. Send push notifications, emails, and SMS by simply describing your audience and message. Check campaign delivery stats, build audience segments, manage templates, and handle user subscriptions all through conversation.ZoomArcade's agent-optimized Zoom tools, with auth and credentials handled for you.Exa SearchFast, intelligent web search and web crawling. Get fresh information about libraries, APIs, and SDKs.SlackArcade's agent-optimized Slack tools, with auth and credentials handled for you.GmailArcade's agent-optimized Gmail tools, with auth and credentials handled for you.COContext7Fetch up-to-date, version-specific documentation and code examples directly into your prompts. Enhance your coding experience by eliminating outdated information and hallucinated APIs. Simply add use context7 to your questions for accurate and relevant answers.Google CalendarArcade's agent-optimized Google Calendar tools, with auth and credentials handled for you.",
+    "input_url": "https://smithery.ai/",
+    "source_url": "https://www.smithery.ai/",
+    "title_clean": "Exa Search",
+    "listing_description": "Fast, intelligent web search and web crawling. Get fresh information about libraries, APIs, and SDKs.",
+    "display_name": "Exa Search",
+    "server_slug": "exa",
+    "server_owner": null
+  },
+  {
+    "source": "smithery-mcp-servers-scraper",
+    "kind": "MCP servers",
+    "index": 2,
+    "title": "TATavilySearch the web with fast, accurate results optimized for AI. Get clean, structured answers with source URLs and relevance scoring.",
+    "url": "https://www.smithery.ai/servers/Tavily",
+    "description": "HubSpotArcade's agent-optimized HubSpot tools, with auth and credentials handled for you.HFHugging FaceAI model hub for machine learning. Discover models, explore datasets, and access model documentation and capabilities.Google DriveArcade's agent-optimized Google Drive tools, with auth and credentials handled for you.Microsoft Outlook MailArcade's agent-optimized Microsoft Outlook Mail tools, with auth and credentials handled for you.TATavilySearch the web with fast, accurate results optimized for AI. Get clean, structured answers with source URLs and relevance scoring.GitHubArcade's agent-optimized GitHub tools, with auth and credentials handled for you.StripeArcade's agent-optimized Stripe tools, with auth and credentials handled for you.",
+    "input_url": "https://smithery.ai/",
+    "source_url": "https://www.smithery.ai/",
+    "title_clean": "TATavily",
+    "listing_description": "Search the web with fast, accurate results optimized for AI. Get clean, structured answers with source URLs and relevance scoring.",
+    "display_name": "Tavily",
+    "server_slug": "tavily",
+    "server_owner": null
+  }
+]
